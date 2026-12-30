@@ -7,10 +7,9 @@ anyone can check a gateway from outside.
 | Network | List | Signing key |
 |---|---|---|
 | `trueopen-testnet-1` | none was published | [`testnet/KEY.md`](testnet/KEY.md), **testnet only** |
-| `trueopen-testnet-2` | `testnet/releases.json`, not published yet | [`testnet/KEY.md`](testnet/KEY.md), **testnet only** |
+| `trueopen-testnet-2` | [`testnet/releases.json`](testnet/releases.json) | [`testnet/KEY.md`](testnet/KEY.md), **testnet only** |
 
-A list counts only with a valid signature. Until the signed testnet list is here, the commands below have nothing to check.
-There is no mainnet, and no mainnet key, yet. Never accept the testnet key for a network not named in this table.
+A list counts only with a valid signature, which the verifier checks. There is no mainnet, and no mainnet key, yet. Never accept the testnet key for a network not named in this table.
 
 ## Check a gateway
 
