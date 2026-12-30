@@ -1,6 +1,7 @@
-# Signing key of the testnet list
+# Signing key of the testnet lists
 
-**For `trueopen-testnet-1` only.** It is not a mainnet key and will not become one.
+**For the test networks `trueopen-testnet-1` and `trueopen-testnet-2` only.** It is not a mainnet key and will not become one.
+Each list names the one network it is for, and the verifier refuses it for any other.
 
 | | |
 |---|---|

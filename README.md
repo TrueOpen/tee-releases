@@ -6,10 +6,10 @@ anyone can check a gateway from outside.
 
 | Network | List | Signing key |
 |---|---|---|
-| `trueopen-testnet-1` | `testnet/releases.json`, not published yet | [`testnet/KEY.md`](testnet/KEY.md), **testnet only** |
+| `trueopen-testnet-1` | none was published | [`testnet/KEY.md`](testnet/KEY.md), **testnet only** |
+| `trueopen-testnet-2` | [`testnet/releases.json`](testnet/releases.json) | [`testnet/KEY.md`](testnet/KEY.md), **testnet only** |
 
-The testnet list appears here with the first testnet TEE gateway; until then the commands below have nothing to check.
-There is no mainnet, and no mainnet key, yet. Never accept the testnet key for another network.
+A list counts only with a valid signature, which the verifier checks. There is no mainnet, and no mainnet key, yet. Never accept the testnet key for a network not named in this table.
 
 ## Check a gateway
 
@@ -22,7 +22,7 @@ There is no mainnet, and no mainnet key, yet. Never accept the testnet key for a
 
        ./nexus-tee-verify \
          --builder-address <gateway address, trueopen1...> \
-         --chain-id trueopen-testnet-1 --chain-grpc https://testnet-grpc.trueopen.ai:443 \
+         --chain-id trueopen-testnet-2 --chain-grpc https://testnet-grpc.trueopen.ai:443 \
          --release-list https://raw.githubusercontent.com/TrueOpen/tee-releases/main/testnet/releases.json \
          --release-key 68609a7b68e9f19c3c9f5aaa941974526437ea18acd33b061a54ac764ab2aa38 \
          --firmware-endorsement auto --crl-file auto
